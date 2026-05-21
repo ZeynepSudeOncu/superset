@@ -166,6 +166,8 @@ RUN mkdir -p \
       requirements \
     && touch superset/static/version_info.json
 
+COPY superset_config.py /app/pythonpath/superset_config.py
+
 # Install Playwright and optionally setup headless browsers
 ARG INCLUDE_CHROMIUM="false"
 ARG INCLUDE_FIREFOX="false"
